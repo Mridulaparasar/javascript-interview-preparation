@@ -29,7 +29,7 @@ This repository contains JavaScript interview practice questions and coding exam
 ## Technologies
 
 - JavaScript
-- Node.js
+- 
 
 ## Au
 
